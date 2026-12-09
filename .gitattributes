@@ -1,0 +1,11 @@
+# Однакові закінчення рядків на macOS і Windows
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ogg binary
+*.wav binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.webp binary
+*.pdf binary

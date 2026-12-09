@@ -1,0 +1,21 @@
+# Godot 4
+.godot/
+*.translation
+.import/
+
+# Збірки та експорт
+/builds/
+*.exe
+*.pck
+*.dmg
+*.zip
+*.app
+
+# macOS / редактори
+.DS_Store
+.idea/
+.vscode/
+
+# Відео та великі файли презентації не комітимо
+*.mp4
+*.mov
