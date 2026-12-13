@@ -1,0 +1,27 @@
+ECHO PROTOCOL    |    16 chambers • 4 sectors • 10-second loops
+
+Extract the ZIP. On Windows keep EchoProtocol.exe and EchoProtocol.pck together.
+On macOS open the app. These are local builds without a verified publisher.
+The source project can also be opened in Godot 4.8 Standard.
+
+Press Enter to start. In the first room walk right, stop on A and press E.
+Your echo will repeat your route as soon as you move again.
+Let it hold A while you jump up to the gold door.
+
+A / D or arrows    Move                 Space / W / Up   Jump
+E                 Save echo             S / Down         Start clock and wait
+R                 Retry with echoes     Z                Undo latest echo
+Shift + R         Restart chamber       H                Toggle hint
+Esc               Pause or return       F / M            Full screen / music
+
+Light every switch together. Cyan needs a runner on it. Amber pulses last only
+as long as the switch says. Step off and back on to trigger another pulse.
+A + field opens when the matching switch lights. A minus field closes.
+Dots on the timeline mark the first time an echo touches each switch.
+When the timer ends a free slot records the take. If all slots are full,
+your current take resets and your saved echoes stay.
+
+The violet shards are optional. R preserves a collected shard until the room
+is cleared. Restarting the chamber discards unsaved attempts. Progress, best
+times and collected shards are saved on this computer after each clear.
+Settings includes reduced motion and a 75% speed option.
