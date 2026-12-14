@@ -319,9 +319,14 @@ func objective(show_hint: bool) -> String:
 	if sim.unlocked: return "All signals active. Reach the gold door."
 	return sim.room.goal
 
+func echo_capacity() -> String:
+	if sim.room.slots == 0:
+		return "NO SLOTS"
+	return "%d/%d SAVED" % [sim.tapes.size(), sim.room.slots]
+
 func hud(show_hint):
 	var r=sim.room
-	panel(24,21,225,50,Color("041526ee"),Color("32546a"))
+	panel(24,21,353,50,Color("041526ee"),Color("32546a"))
 	box(24,26,4,40,SKY)
 	for x in [45,57]:
 		beam(x+9,37,x,46,SKY,3)
@@ -333,6 +338,9 @@ func hud(show_hint):
 			shape([x+5,36,x+14,36,x+9,56,x,56],SKY if k<sim.tapes.size() else Color("436377"))
 		else:
 			box(x+1,45,8,2,Color("597181"))
+	box(237,31,1,30,Color("32546a"))
+	var capacity_color = GOLD if r.slots == 0 else SKY if sim.tapes.size() == r.slots else PAPER
+	label(echo_capacity(),307,46,18,capacity_color,1,1,126)
 	var n=r.pads.size()
 	for i in n:
 		var x=640+(i-(n-1)*.5)*56
