@@ -1,0 +1,60 @@
+Echo Protocol    Godot 4.8    b4aeb42
+Test result lines from tests/run.gd and tests/interface.gd
+
+CLEAR 01  First Trace         1 echoes   2.93 s
+CLEAR 02  Counterweight       1 echoes   4.68 s
+CLEAR 03  Split Signal        2 echoes   5.88 s
+CLEAR 04  Bookends            2 echoes   2.76 s
+CLEAR 05  Hard Light          2 echoes   3.01 s
+CLEAR 06  Interlock           3 echoes   4.30 s
+CLEAR 07  Afterglow           0 echoes   2.95 s
+CLEAR 08  Two Notes           1 echoes   2.54 s
+CLEAR 09  Closing Time        1 echoes   2.30 s
+CLEAR 10  The Airlock         2 echoes   2.84 s
+CLEAR 11  Rush Hour           2 echoes   5.18 s
+CLEAR 12  Crossfade           2 echoes   4.42 s
+CLEAR 13  Slingshot           2 echoes   5.92 s
+CLEAR 14  Deadlock            3 echoes   3.71 s
+CLEAR 15  Convergence         2 echoes   2.74 s
+CLEAR 16  Last Signal         3 echoes   6.28 s
+SHARD 01 collected and chamber cleared
+SHARD 02 collected and chamber cleared
+SHARD 03 collected and chamber cleared
+SHARD 04 collected and chamber cleared
+SHARD 05 collected and chamber cleared
+SHARD 06 collected and chamber cleared
+SHARD 07 collected and chamber cleared
+SHARD 08 collected and chamber cleared
+SHARD 09 collected and chamber cleared
+SHARD 10 collected and chamber cleared
+SHARD 11 collected and chamber cleared
+SHARD 12 collected and chamber cleared
+SHARD 13 collected and chamber cleared
+SHARD 14 collected and chamber cleared
+SHARD 15 collected and chamber cleared
+SHARD 16 collected and chamber cleared
+FAILURES 0
+PASS Boot and menu
+PASS Locked selection
+PASS Keyboard start
+PASS Empty slot on chamber entry
+PASS Step on A with D
+PASS Keyboard echo
+PASS Full slot after saving on A
+PASS Retry retains the saved count
+PASS Auto-pause and release input
+PASS Clear, record, unlock
+PASS Hint and stationary recording
+PASS Retry
+PASS Assist and motion options
+PASS Progress and settings round trip
+PASS Audio assets available
+PASS Chamber 2
+PASS Saving with timing assist
+PASS Undo clears count and contact dots
+PASS Zero slots rejects a save without rewinding
+PASS Capacity refreshes for the final chamber
+PASS A shard stays provisional until clear
+PASS Retry keeps the provisional shard
+PASS Clear banks the retried shard on disk
+INTERFACE FAILURES 0
