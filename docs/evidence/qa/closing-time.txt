@@ -1,0 +1,11 @@
+Room 09    command    loop seconds    (x, feet y)    [A lit]
+
+Immediate recording and replay
+ 9 |   130  0.68  (129.7517, 550.0)  [true]
+ 9 |  1080  7.00  (614.0, 550.0)  [true]
+
+Delayed recording and replay
+ 9 |  t1.4  1.40  (348.0, 550.0)  [false]
+ 9 |   130  2.08  (129.7517, 550.0)  [true]
+ 9 |   683  0.99  (682.7995, 550.0)  [false]
+ 9 |  t2.2  2.20  (682.7995, 550.0)  [true]
